@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Auth State</title>
+</head>
+<body>
+  <h1>LocalStorage Debug</h1>
+  <button onclick="clearAll()">Clear All localStorage</button>
+  <button onclick="showData()">Show Data</button>
+  <pre id="output"></pre>
+
+  <script>
+    function showData() {
+      const output = document.getElementById('output');
+      const data = {
+        currentUser: localStorage.getItem('currentUser'),
+        users: localStorage.getItem('users'),
+        allKeys: Object.keys(localStorage)
+      };
+      output.textContent = JSON.stringify(data, null, 2);
+    }
+
+    function clearAll() {
+      localStorage.clear();
+      alert('localStorage cleared! Now refresh the app at localhost:5173');
+      showData();
+    }
+
+    // Show on load
+    showData();
+  </script>
+</body>
+</html>
