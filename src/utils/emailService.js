@@ -3,7 +3,7 @@ import emailjs from '@emailjs/browser'
 // EmailJS Configuration
 // You'll need to set up a free account at https://www.emailjs.com/
 // and replace these with your actual credentials
-const EMAILJS_SERVICE_ID = 'service_isw3rb2' // Replace with your EmailJS service ID
+const EMAILJS_SERVICE_ID = 'service_96il7tk' // Replace with your EmailJS service ID
 const EMAILJS_TEMPLATE_ID = 'template_qrmbu3l' // Replace with your EmailJS template ID
 const EMAILJS_PUBLIC_KEY = 't_T36KgXLtYJjpxWh' // Replace with your EmailJS public key
 
