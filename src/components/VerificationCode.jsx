@@ -200,7 +200,7 @@ const VerificationCode = ({ email, name, onVerify, onBack, onResend }) => {
             </span>
           )}
           <p className="text-xs text-gray-500 mt-3">
-            💡 Tip: Check your spam folder or browser console (F12) for the code
+            💡 Tip: Check your spam folder or hit F12 and select console for the code
           </p>
         </div>
 
